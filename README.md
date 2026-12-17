@@ -4,6 +4,24 @@ C# Windows Forms için liste ekranlarında **klavyeden yazdıkça ilgili satıra
 Filtreleme yapmaz; örneğin 100 satırlık listede `K` yazınca K ile başlayan ilk satıra,
 `KE` yazınca "Kedi" satırına gider.
 
+## Ekran görüntüleri
+
+**1. Ana ekran:** kutuya yazıp veya boş bırakıp **L** butonuna basılır.
+
+![Ana ekran](docs/images/01-ana-ekran.png)
+
+**2. Liste açılır, klavyeden `ked` yazılır →** "Kedi" satırına gider (alttaki sarı çubukta aranan metin görünür).
+
+![ked yazıldı](docs/images/02-liste-ked-yazildi.png)
+
+**3. 1 saniye sonra arama sıfırlanır, `kart` yazılır →** "Kartal" satırına gider. Liste filtrelenmez, sadece imleç gider.
+
+![kart yazıldı](docs/images/03-liste-kart-yazildi.png)
+
+**4. Enter ile seçilir →** seçilen kaydın değerleri ana ekrana dolar.
+
+![Seçim sonrası](docs/images/04-secim-sonrasi.png)
+
 ## Özellikler
 
 - Varsayılan olarak **ilk görünen kolonda** arar (istenirse başka kolon seçilebilir).
